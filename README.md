@@ -1,2 +1,2 @@
 # my_first_repo
-learning Git and GitJHub
+learning Git and GitHub
